@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body  {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding-top: 70px;
+    min-height: 100vh;
+    font-family: 'Outfit', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    background-color: hsl(30, 54%, 90%);
+}
+
+.recipe-container{
+    padding: 5%;
+    width: 100%;
+    max-width: 1000px;
+    background-color: #fff;
+    border-radius: 40px;
+}
+
+.img-omlette {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+    border-radius: 20px;
+}
+
+.recipe-title {
+    color: hsl(24, 5%, 18%);
+    font-family: 'Young Serif', Arial, serif;
+    font-size: 52px;
+}
+
+.recipe-text {
+    color: hsl(30, 10%, 34%);
+    font-size: 21.5px;
+}
+
+.preparation-box {
+    background-color: hsl(330, 100%, 98%);
+    padding:20px 40px;
+    color: hsl(30, 10%, 34%);    
+}
+
+.preparation-title {
+    color: hsl(332, 51%, 32%);
+    font-size: 1.4em;
+}
+
+.preparation-list li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.preparation-list li {
+    padding-left: 8px;
+    margin-bottom: 10px;
+}
+
+.preparation-list {
+    font-size: 1.3em;
+}
+
+.recipe-subtitle {
+    color: hsl(14, 45%, 36%);
+    font-family: 'Young Serif', Arial, serif;
+    font-size: 2em;
+}
+
+.ingridients-list li::marker {
+        color: hsl(14, 45%, 36%);
+}
+
+.ingridients-list li {
+    padding-left: 14px;
+    margin-bottom: 18px;
+}
+
+.ingridients-list {
+    font-size: 1.3em;
+    color: hsl(30, 10%, 34%); 
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid hsl(30, 18%, 87%);
+    margin: 30px 0;
+}
+
+.instructions-list li::marker {
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+}
+
+.instructions-list li {
+    padding-left: 8px; 
+    margin-bottom: 10px;
+}
+
+.instructions-list {
+    font-size: 1.3em;
+    color: hsl(30, 10%, 34%);     
+}
+
+.nutrition-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 24px;
+    font-size: 1.3em;
+}
+
+.nutrition-table tr {
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-table tr:last-child {
+    border-bottom: none;
+}
+
+.nutrition-table td {
+    padding: 12px 32px;
+    color: hsl(30, 10%, 34%);
+}
+
+.nutrition-table td:last-child {
+    color: hsl(14, 45%, 36%);
+}
